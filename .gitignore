@@ -14,9 +14,6 @@ data/
 mlruns/
 catboost_info/
 
-# Модель (если ты не хочешь выкладывать сам файл модели, но обычно для демо его оставляют)
-# *.pkl
-# *.joblib
 
 # Настройки IDE
 .vscode/
@@ -25,3 +22,7 @@ catboost_info/
 # Файлы системы
 .DS_Store
 Thumbs.db
+
+models/
+*.pkl
+*.joblib
