@@ -1,0 +1,20 @@
+{
+  "restaurant_city": "Moscow",
+  "hour": 18,
+  "is_holiday": 0,
+  "month": 1,
+  "day_of_week": 1,
+  "wind_speed": null,
+  "base_speed_kmh": 15.0,
+  "is_fast_food": 1,
+  "temperature": -10.0,
+  "items_count": 2,
+  "is_express_delivery": 0,
+  "traffic_level": null,
+  "is_rush_hour_custom": 1,
+  "precip_mm": 0.1,
+  "prep_time_avg": 15,
+  "distance_km": 3.2,
+  "season": "winter",
+  "vehicle_type": "bike"
+}

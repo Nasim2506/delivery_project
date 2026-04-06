@@ -1,0 +1,27 @@
+# Виртуальное окружение
+.venv/
+env/
+venv/
+ENV/
+
+# Python кэш
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Данные и логи
+data/
+mlruns/
+catboost_info/
+
+# Модель (если ты не хочешь выкладывать сам файл модели, но обычно для демо его оставляют)
+# *.pkl
+# *.joblib
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# Файлы системы
+.DS_Store
+Thumbs.db

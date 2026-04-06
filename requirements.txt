@@ -1,0 +1,13 @@
+pandas
+numpy
+catboost
+optuna
+mlflow
+scikit-learn
+ipykernel
+phik
+tqdm
+fastapi
+uvicorn
+pydantic
+holidays
